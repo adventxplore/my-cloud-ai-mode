@@ -1,1 +1,0 @@
-    st.caption("Universal Cloud AI Assistant") 
